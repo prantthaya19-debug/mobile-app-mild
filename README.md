@@ -122,8 +122,3 @@ http://localhost/mobileapp.ปราณัฐญา/index.php
 4. **ทดสอบเปิดไฟล์ `form_handler.php` โดยตรง (GET Test):**
    - พิมพ์ URL: `http://localhost/mobileapp.ปราณัฐญา/form_handler.php`
    - สังเกตว่าจะพบหน้าแจ้งเตือนว่าเป็น HTTP GET และมีฟอร์มทดสอบสำหรับทดลองส่งค่า
-#   m o b i l e - a p p - m i l d  
- #   m o b i l e - a p p - m i l d  
- #   m o b i l e - a p p - m i l d  
- #   m o b i l e - a p p - m i l d  
- 
